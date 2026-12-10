@@ -27,7 +27,7 @@ header:
 - [AeroSpace Agent Notify](https://github.com/khkim6040/aerospace-agent-notify) - macOS notification when an AI agent finishes in an unfocused AeroSpace workspace
 - [Lingo Lens](https://github.com/khkim6040/lingo-lens) - Chrome extension that translates pages into the language you're learning and shows word meanings on hover
 
-## For fun
+## FOr FuN
 
 - [GwanLang](https://github.com/khkim6040/GwanLang) - Tree-walking interpreter written in Kotlin
 - [Gwanbase](https://github.com/khkim6040/Gwanbase) - Relational database built from scratch in Kotlin, from disk I/O to SQL parser, transactions, and the PostgreSQL wire protocol
