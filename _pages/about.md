@@ -34,6 +34,7 @@ header:
 - [System Internals Study](https://github.com/khkim6040/system-internals-study) - Layer-by-layer deep dive into what a backend actually runs on
 - [Browser Fingerprint Lab](https://fingerprint.gwanho.com) - What a web page learns about you with zero permissions
 - [Concurrency Ticketing Lab](https://github.com/khkim6040/concurrency-ticketing-lab) - Toggle race conditions in a ticket booking system and watch consistency and throughput trade off
+- [Job Description Driven Development](https://jddd-web.vercel.app) - Treating backend job postings as specs and rebuilding their systems as runnable local demos
 - [KR Breach Archive](https://kr-breach-archive.gwanho.com) - Archive of security breaches and data leaks at Korean companies
 
 </div>
@@ -58,6 +59,7 @@ header:
 - [System Internals Study](https://github.com/khkim6040/system-internals-study) - 백엔드가 실제로 무엇 위에서 돌아가는지 계층별로 파고드는 스터디
 - [Browser Fingerprint Lab](https://fingerprint.gwanho.com) - 아무 권한 없이 웹 페이지가 알아낼 수 있는 것들
 - [Concurrency Ticketing Lab](https://github.com/khkim6040/concurrency-ticketing-lab) - 티켓 예매 시스템에서 레이스 컨디션을 켜고 끄며 일관성과 처리량의 트레이드오프를 관찰
+- [Job Description Driven Development](https://jddd-web.vercel.app) - 백엔드 채용공고를 스펙 삼아 그 시스템을 로컬에서 돌아가는 데모로 다시 만드는 프로젝트
 - [KR Breach Archive](https://kr-breach-archive.gwanho.com) - 한국 기업 보안 침해·개인정보 유출 사고 아카이브
 
 </div>
@@ -82,6 +84,7 @@ header:
 - [System Internals Study](https://github.com/khkim6040/system-internals-study) - バックエンドが実際に何の上で動いているのかを層ごとに掘り下げる学習記録
 - [Browser Fingerprint Lab](https://fingerprint.gwanho.com) - 権限ゼロでもWebページがあなたについて知り得ること
 - [Concurrency Ticketing Lab](https://github.com/khkim6040/concurrency-ticketing-lab) - チケット予約システムでレースコンディションを切り替え、一貫性とスループットのトレードオフを観察
+- [Job Description Driven Development](https://jddd-web.vercel.app) - バックエンドの求人票を仕様として、そのシステムをローカルで動くデモとして再現するプロジェクト
 - [KR Breach Archive](https://kr-breach-archive.gwanho.com) - 韓国企業のセキュリティ侵害・個人情報流出事故アーカイブ
 
 </div>
