@@ -10,7 +10,7 @@ site_theme               : "default"
 title                    : "Gwanho Kim"
 title_separator          : "-"
 name                     : &name "Gwanho Kim"
-description              : &description "personal description"
+description              : &description "Backend developer at Naver Financial. Things I built out of need, and for fun."
 url                      : "https://gwanho.com" # Prod
 # url                      : "http://localhost:4000" # Dev
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
