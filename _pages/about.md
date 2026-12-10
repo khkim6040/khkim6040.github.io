@@ -25,7 +25,7 @@ header:
 - [Adulting Guide](https://adulting.gwanho.com) - Because nobody teaches you how to be an adult
 - [Vanish Pointer](https://github.com/khkim6040/vanish-pointer?tab=readme-ov-file#install) - macOS app that hides the cursor while you scroll, in any app
 
-## Out of curiosity
+## For fun
 
 - [GwanLang](https://github.com/khkim6040/GwanLang) - Tree-walking interpreter written in Kotlin
 - [Gwanbase](https://github.com/khkim6040/Gwanbase) - Relational database built from scratch in Kotlin, from disk I/O to SQL parser, transactions, and the PostgreSQL wire protocol
@@ -46,7 +46,7 @@ header:
 - [어른이 가이드](https://adulting.gwanho.com) - 어른이 되는 건 아무도 안 알려줬으니까
 - [Vanish Pointer](https://github.com/khkim6040/vanish-pointer?tab=readme-ov-file#install) - 어떤 앱에서든 스크롤 중에는 커서를 숨겨주는 macOS 앱
 
-## 궁금해서 만든 것
+## 재미로 만든 것
 
 - [GwanLang](https://github.com/khkim6040/GwanLang) - Kotlin으로 작성한 트리 워킹 인터프리터
 - [Gwanbase](https://github.com/khkim6040/Gwanbase) - 디스크 I/O부터 SQL 파서, 트랜잭션, PostgreSQL 와이어 프로토콜까지 Kotlin으로 바닥부터 만든 관계형 데이터베이스
@@ -67,7 +67,7 @@ header:
 - [大人ガイド](https://adulting.gwanho.com) - 大人になる方法は誰も教えてくれなかったから
 - [Vanish Pointer](https://github.com/khkim6040/vanish-pointer?tab=readme-ov-file#install) - どのアプリでもスクロール中はカーソルを隠すmacOSアプリ
 
-## 好奇心で作ったもの
+## 遊びで作ったもの
 
 - [GwanLang](https://github.com/khkim6040/GwanLang) - Kotlinで書いたツリーウォーキング型インタプリタ
 - [Gwanbase](https://github.com/khkim6040/Gwanbase) - ディスクI/OからSQLパーサ、トランザクション、PostgreSQLワイヤプロトコルまでKotlinでゼロから作ったリレーショナルデータベース
