@@ -77,7 +77,7 @@ header:
 - [AeroSpace Agent Notify](https://github.com/khkim6040/aerospace-agent-notify) - フォーカス外のAeroSpaceワークスペースでAIエージェントの作業が終わるとmacOS通知を送るツール
 - [Lingo Lens](https://github.com/khkim6040/lingo-lens) - 学習中の言語でWebページを翻訳し、単語にマウスを乗せると意味を表示するChrome拡張機能
 
-## 遊びで作ったもの
+## アソびデ作っタもノ
 
 - [GwanLang](https://github.com/khkim6040/GwanLang) - Kotlinで書いたツリーウォーキング型インタプリタ
 - [Gwanbase](https://github.com/khkim6040/Gwanbase) - ディスクI/OからSQLパーサ、トランザクション、PostgreSQLワイヤプロトコルまでKotlinでゼロから作ったリレーショナルデータベース
