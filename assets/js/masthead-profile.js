@@ -5,7 +5,6 @@
   if (btn && panel) {
     var setOpen = function (open) {
       panel.classList.toggle('is-open', open);
-      btn.classList.toggle('close', open);
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     };
 

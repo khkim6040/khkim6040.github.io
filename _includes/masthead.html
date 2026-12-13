@@ -49,7 +49,7 @@
     </div>
     {% comment %} 모바일 전용 햄버거 메뉴. 위에는 사이트 페이지, 아래에는 프로필 링크를 두 섹션으로 보여 준다. 데스크톱은 기존 greedy nav를 그대로 쓴다. {% endcomment %}
     <div class="masthead__nav-toggle">
-      <button type="button" class="masthead__nav-btn" aria-label="Menu" aria-expanded="false" aria-controls="masthead-nav-panel"><div class="navicon"></div></button>
+      <button type="button" class="masthead__profile-link masthead__nav-btn" aria-label="Menu" aria-expanded="false" aria-controls="masthead-nav-panel"><i class="fas fa-fw fa-bars masthead__nav-icon--open" aria-hidden="true"></i><i class="fas fa-fw fa-xmark masthead__nav-icon--close" aria-hidden="true"></i></button>
       <div id="masthead-nav-panel" class="masthead__nav-panel">
         <p class="masthead__nav-heading" data-lang-en="Pages" data-lang-ko="페이지" data-lang-ja="ページ">Pages</p>
         <ul class="masthead__nav-pages">
