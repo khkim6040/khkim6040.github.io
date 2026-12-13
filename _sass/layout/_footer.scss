@@ -62,6 +62,17 @@
   font-size: $type-size-7;
 }
 
+/* Sitemap 링크를 아래 FOLLOW 줄과 같은 글꼴·크기로 맞춘다 */
+.page__footer-links {
+  margin: 0;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  font-family: $sans-serif-narrow;
+  font-size: $type-size-6;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
 .page__footer-follow {
   ul {
     margin: 0;

@@ -246,6 +246,23 @@
   text-transform: uppercase;
 }
 
+/* 게시 날짜 줄은 바로 위 읽는 시간 줄(.page__meta)과 같은 크기·색으로 맞춘다 */
+.page__date {
+  clear: both;
+  color: var(--global-text-color-light);
+  font-family: $sans-serif;
+  font-size: $type-size-6;
+}
+
+.page__title + .page__date {
+  margin-top: -0.5em;
+}
+
+// 읽는 시간 줄(float)의 아래 여백을 줄여 두 줄이 한 묶음으로 보이게 한다
+.page__meta:has(+ .page__date) {
+  margin-bottom: 0.25em;
+}
+
 
 /*
    Page taxonomy
@@ -267,13 +284,19 @@
   margin-bottom: 8px;
   padding: 5px 10px;
   text-decoration: none;
-  border: 1px solid var(--global-border-color);
+  // 라이트 모드의 --global-border-color는 흰 배경에서 거의 안 보여서 한 단계 진한 색을 쓴다
+  border: 1px solid var(--global-dark-border-color);
   border-radius: $border-radius;
 
   &:hover {
     text-decoration: none;
     color: var(--global-link-color-hover);
   }
+}
+
+// 다크 모드의 --global-dark-border-color는 배경과 거의 같은 색이라 원래 값을 쓴다
+html[data-theme="dark"] .page__taxonomy-item {
+  border-color: var(--global-border-color);
 }
 
 
