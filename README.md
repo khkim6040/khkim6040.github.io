@@ -5,3 +5,4 @@ PR 본문에 넣을 스크린샷과 동영상만 모아 두는 브랜치입니�
 - `header-profile/fixed/`: 헤더 고정 배치안 (PR #9)
 - `header-profile/scroll-dock/`: 스크롤하면 합치기안 (PR #10)
 - `header-hamburger/`: 햄버거 버튼 아이콘 교체 전후
+- `ui-audit/`: gwanho.com 어긋난 UI 점검 근거 스크린샷 (파일 앞 숫자 = 보고 항목 번호, overview-* = 11개 페이지 한눈에 보기)
