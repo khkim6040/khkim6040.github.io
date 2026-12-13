@@ -1,4 +1,6 @@
 {% include base_path %}
+{% assign author = site.author %}
+{% if author.avatar contains "://" %}{% assign author_avatar = author.avatar %}{% else %}{% assign author_avatar = author.avatar | prepend: "/contents/images/" | prepend: base_path %}{% endif %}
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
@@ -6,7 +8,7 @@
       <nav id="site-nav" class="greedy-nav">
         <button><div class="navicon"></div></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="{{ base_path }}/">{{ site.title }}</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="{{ base_path }}/" class="masthead__title"><img src="{{ author_avatar }}" class="masthead__avatar" alt="" aria-hidden="true" width="26" height="26"><span class="masthead__title-text">{{ site.title }}</span></a></li>
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
@@ -21,6 +23,21 @@
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
+    </div>
+    {% comment %} 모바일에서 본문 위 프로필 줄이 헤더 밑으로 지나가면 나타나는 헤더 프로필 링크(masthead-profile.js). 데스크톱은 사이드바가 고정이라 숨긴다. {% endcomment %}
+    <div class="masthead__profile">
+      {% if author.github %}
+        <a href="https://github.com/{{ author.github }}" class="masthead__profile-link" aria-label="GitHub"><i class="fab fa-fw fa-github" aria-hidden="true"></i></a>
+      {% endif %}
+      {% if author.cv %}
+        <a href="{{ site.baseurl }}{{ author.cv }}" class="masthead__profile-link" aria-label="CV" data-cv-link data-cv-en="{{ site.baseurl }}{{ author.cv }}" {% if author.cv_ko %}data-cv-ko="{{ site.baseurl }}{{ author.cv_ko }}"{% endif %}><i class="fas fa-fw fa-file-lines" aria-hidden="true"></i></a>
+      {% endif %}
+      <div class="masthead__profile-more">
+        <button type="button" class="masthead__profile-link masthead__profile-more-btn" aria-label="More links" aria-expanded="false" aria-controls="masthead-profile-urls"><i class="fas fa-fw fa-ellipsis" aria-hidden="true"></i></button>
+        <ul id="masthead-profile-urls" class="masthead__profile-urls social-icons">
+          {% include author-urls.html %}
+        </ul>
+      </div>
     </div>
     <div id="lang-toggle" class="lang-dropdown">
       <button type="button" class="lang-dropdown__trigger" aria-label="Language" aria-expanded="false">
