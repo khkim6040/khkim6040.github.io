@@ -19,6 +19,11 @@ $masthead-profile-max: $large - 1px;
 }
 
 @media screen and (max-width: $masthead-profile-max) {
+  // 테마 기본값(min-width: 250px)이면 헤더에 아이콘이 들어갈 자리가 모자라 겹친다
+  .greedy-nav {
+    min-width: 0;
+  }
+
   // 아바타가 들어갈 자리만큼 제목 오른쪽 여백(2em)을 줄인다
   .masthead__menu-item--lg {
     padding-right: 0.5em;
