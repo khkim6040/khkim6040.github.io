@@ -1,16 +1,25 @@
 {% include base_path %}
 
+{% comment %} 이전/다음 버튼에 이동할 페이지 제목을 함께 보여 준다(버튼만 있으면 빈 상자처럼 보여서). 제목은 language.js가 언어에 맞게 바꾼다. {% endcomment %}
 {% if page.previous or page.next %}
-  <nav class="pagination">
+  <nav class="pagination pagination--titled">
     {% if page.previous %}
-      <a href="{{ base_path }}{{ page.previous.url }}" class="pagination--pager" title="{{ page.previous.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+      {% assign p = page.previous %}
+      <a href="{{ base_path }}{{ p.url }}" class="pagination--pager pagination--pager-prev">
+        <span class="pagination__label" data-lang-en="Previous" data-lang-ko="이전" data-lang-ja="前へ">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</span>
+        <span class="pagination__title" data-lang-en="{{ p.title | strip_html | strip | escape }}" data-lang-ko="{{ p.title_ko | default: p.title | strip_html | strip | escape }}" data-lang-ja="{{ p.title_ja | default: p.title | strip_html | strip | escape }}">{{ p.title | strip_html | strip }}</span>
+      </a>
     {% else %}
-      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+      <span class="pagination--pager pagination--pager-prev disabled" aria-hidden="true"></span>
     {% endif %}
     {% if page.next %}
-      <a href="{{ base_path }}{{ page.next.url }}" class="pagination--pager" title="{{ page.next.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
+      {% assign n = page.next %}
+      <a href="{{ base_path }}{{ n.url }}" class="pagination--pager pagination--pager-next">
+        <span class="pagination__label" data-lang-en="Next" data-lang-ko="다음" data-lang-ja="次へ">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</span>
+        <span class="pagination__title" data-lang-en="{{ n.title | strip_html | strip | escape }}" data-lang-ko="{{ n.title_ko | default: n.title | strip_html | strip | escape }}" data-lang-ja="{{ n.title_ja | default: n.title | strip_html | strip | escape }}">{{ n.title | strip_html | strip }}</span>
+      </a>
     {% else %}
-      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
+      <span class="pagination--pager pagination--pager-next disabled" aria-hidden="true"></span>
     {% endif %}
   </nav>
 {% endif %}

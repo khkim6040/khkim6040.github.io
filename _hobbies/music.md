@@ -10,15 +10,11 @@ excerpt_ja: "韓国インディー音楽、特にソンエプル（ThornApple）
 
 <div data-content-lang="en" markdown="1">
 
-## Music
-
 Big fan of ThornApple, a korean indie band. Check out my [SoundCloud!](https://soundcloud.com/ho0ou)
 
 </div>
 
 <div data-content-lang="ja" markdown="1">
-
-## 音楽
 
 韓国のインディーバンド、ソンエプル（ThornApple）の大ファン。私の[SoundCloud](https://soundcloud.com/ho0ou)もぜひ聴いてみてください！
 

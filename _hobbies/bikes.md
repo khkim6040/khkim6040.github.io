@@ -74,8 +74,6 @@ Rode the Geum River (금강) and Ocheon (오천) bike paths over two days, ~150 
 
 <div data-content-lang="ja" markdown="1">
 
-## 自転車ライディング
-
 ### 2024年夏
 仁川から釜山まで自転車で韓国縦断、633km
 

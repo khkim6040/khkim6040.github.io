@@ -7,13 +7,13 @@
   <li><a href="https://www.naverfincorp.com/" target="_blank"><i class="fas fa-fw fa-building icon-pad-right" aria-hidden="true"></i>{{ author.employer }}</a></li>
 {% endif %}
 {% if author.cv %}
-  <li><a href="{{ site.baseurl }}{{ author.cv }}" data-cv-link data-cv-en="{{ site.baseurl }}{{ author.cv }}" {% if author.cv_ko %}data-cv-ko="{{ site.baseurl }}{{ author.cv_ko }}"{% endif %} onclick="gtag('event', 'click', { 'event_category': 'Download', 'event_label': 'CV' });"><i class="fas fa-fw fa-file-pdf icon-pad-right" aria-hidden="true"></i>CV</a></li>
+  <li><a href="{{ site.baseurl }}{{ author.cv }}" data-cv-link data-cv-en="{{ site.baseurl }}{{ author.cv }}" {% if author.cv_ko %}data-cv-ko="{{ site.baseurl }}{{ author.cv_ko }}"{% endif %} onclick="gtag('event', 'click', { 'event_category': 'Download', 'event_label': 'CV' });"><i class="fas fa-fw fa-file-lines icon-pad-right" aria-hidden="true"></i>CV</a></li>
 {% endif %}
 {% if author.uri %}
   <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
 {% endif %}
 {% if author.blog %}
-  <li><a href="{{ author.blog }}"><i class="fas fa-fw fa-home icon-pad-right" aria-hidden="true"></i>Blog</a></li>
+  <li><a href="{{ author.blog }}"><i class="fas fa-fw fa-blog icon-pad-right" aria-hidden="true"></i>Blog</a></li>
 {% endif %}  
 {% if author.github %}
   <li><a href="https://github.com/{{ author.github }}"><i class="fab fa-fw fa-github icon-pad-right" aria-hidden="true"></i>GitHub</a></li>

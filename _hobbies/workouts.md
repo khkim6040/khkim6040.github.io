@@ -1,5 +1,6 @@
 ---
 title: "Workouts"
+title_ko: "운동"
 title_ja: "ワークアウト"
 collection: hobbies
 type: "Hobby"
@@ -9,8 +10,6 @@ excerpt_ja: "朝はジム、週末はランニング。記録更新より、怪�
 ---
 
 <div data-content-lang="en" markdown="1">
-
-## Workouts
 
 ### Jan 2026 – Present
 
@@ -22,8 +21,6 @@ The goal is to stay injury-free and keep at it, rather than chasing records.
 
 <div data-content-lang="ko" markdown="1">
 
-## 운동
-
 ### 2026년 1월 ~ 현재
 
 월~금 아침 헬스, 주말에 하루는 10km 정도 뛰려고 합니다.
@@ -33,8 +30,6 @@ The goal is to stay injury-free and keep at it, rather than chasing records.
 </div>
 
 <div data-content-lang="ja" markdown="1">
-
-## ワークアウト
 
 ### 2026年1月〜現在
 

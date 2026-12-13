@@ -26,7 +26,7 @@
       <a href="https://github.com/{{ author.github }}" aria-label="GitHub"><i class="fab fa-fw fa-github" aria-hidden="true"></i></a>
     {% endif %}
     {% if author.blog %}
-      <a href="{{ author.blog }}" aria-label="Blog"><i class="fas fa-fw fa-home" aria-hidden="true"></i></a>
+      <a href="{{ author.blog }}" aria-label="Blog"><i class="fas fa-fw fa-blog" aria-hidden="true"></i></a>
     {% endif %}
     {% if author.cv %}
       <a href="{{ site.baseurl }}{{ author.cv }}" aria-label="CV" data-cv-link data-cv-en="{{ site.baseurl }}{{ author.cv }}" {% if author.cv_ko %}data-cv-ko="{{ site.baseurl }}{{ author.cv_ko }}"{% endif %}><i class="fas fa-fw fa-file-lines" aria-hidden="true"></i></a>

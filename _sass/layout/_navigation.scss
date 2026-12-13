@@ -158,6 +158,64 @@
   }
 }
 
+/* 제목을 함께 보여 주는 이전/다음 버튼(post_pagination.html).
+   두 버튼을 따로 떨어진 상자로 두고, 없는 쪽은 자리만 남긴다. */
+.pagination--titled {
+  display: flex;
+  gap: 0.75em;
+
+  // 테마의 clearfix 가상 요소가 flex 항목이 되어 오른쪽에 gap만큼 빈자리를 만들지 않게 한다
+  &::before,
+  &::after {
+    display: none;
+  }
+
+  .pagination--pager {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    margin-left: 0;
+    padding: 0.75em 1em;
+    float: none;
+    font-weight: normal;
+    text-align: left;
+    border-radius: $border-radius;
+
+    &:hover {
+      border-color: var(--global-link-color-hover);
+    }
+
+    &.disabled {
+      visibility: hidden;
+    }
+  }
+
+  .pagination--pager-next {
+    text-align: right;
+  }
+
+  .pagination__label {
+    display: block;
+    font-size: $type-size-7;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--global-text-color-light);
+  }
+
+  .pagination__title {
+    display: block;
+    margin-top: 0.15em;
+    font-size: $type-size-6;
+    font-weight: bold;
+    color: var(--global-text-color);
+    overflow-wrap: anywhere;
+  }
+
+  .pagination--pager:hover .pagination__title {
+    color: var(--global-link-color-hover);
+  }
+}
+
 .page__content + .pagination,
 .page__meta + .pagination {
   margin-top: 2em;
