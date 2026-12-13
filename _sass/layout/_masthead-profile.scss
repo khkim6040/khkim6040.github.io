@@ -1,15 +1,18 @@
 /* ==========================================================================
    MASTHEAD PROFILE (스크롤하면 합치기)
-   모바일에서 처음에는 본문 위 프로필 줄이 지금처럼 보이고, 그 줄이 스크롤로
-   고정 헤더 밑으로 지나가면 헤더 안에 작은 아바타와 링크 아이콘이 나타난다.
+   모바일($large 미만)에서 처음에는 본문 위 프로필 줄이 지금처럼 보이고, 그 줄이
+   고정 헤더 밑으로 지나가면 헤더 안에 작은 아바타와 GitHub·CV 아이콘이 나타난다.
    상태는 assets/js/masthead-profile.js가 .masthead에 is-profile-docked 클래스로 준다.
-   데스크톱($large 이상)은 사이드바 프로필이 고정으로 보이므로 헤더 쪽 요소는 숨긴다.
+   테마의 햄버거 버튼과 ··· 버튼은 햄버거 하나로 합친다.
+   헤더 순서: [아바타·이름] … [GitHub][CV] [다크 모드][언어][☰]
+   데스크톱($large 이상)은 사이드바 프로필과 기존 내비게이션을 그대로 쓴다.
    ========================================================================== */
 
 $masthead-profile-max: $large - 1px;
 
 .masthead__avatar,
-.masthead__profile {
+.masthead__profile,
+.masthead__nav-toggle {
   display: none;
 }
 
@@ -18,59 +21,100 @@ $masthead-profile-max: $large - 1px;
   align-items: center;
 }
 
+// 다크 모드 버튼 아이콘: 내비게이션의 #theme-icon처럼 라이트는 해, 다크는 달
+// (Font Awesome의 .fa-solid display 규칙보다 우선하도록 버튼 클래스를 붙인다)
+.masthead__theme-btn .masthead__theme-icon--dark,
+html[data-theme="dark"] .masthead__theme-btn .masthead__theme-icon--light {
+  display: none;
+}
+
+html[data-theme="dark"] .masthead__theme-btn .masthead__theme-icon--dark {
+  display: inline-block;
+}
+
 @media screen and (max-width: $masthead-profile-max) {
+  // 제목만 남기고 나머지는 오른쪽 묶음과 햄버거 메뉴가 맡는다
+  .masthead__menu {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
   // 테마 기본값(min-width: 250px)이면 헤더에 아이콘이 들어갈 자리가 모자라 겹친다
   .greedy-nav {
     min-width: 0;
   }
 
-  // 384px 안팎 폭에서 제목·테마 버튼·햄버거 버튼·아이콘·국기가 한 줄에 들어가도록 여백을 조금씩 줄인다
-  .greedy-nav .visible-links #theme-toggle a {
-    margin-left: 0.75rem;
+  // 페이지 링크, 테마 버튼, 테마의 햄버거 버튼과 펼침 목록은 새 햄버거 메뉴로 옮겼다
+  #site-nav > button,
+  #site-nav .hidden-links,
+  #site-nav .visible-links > li:not(.masthead__menu-item--lg) {
+    display: none !important;
+  }
+
+  .masthead__menu-item--lg {
+    padding-right: 0.25em;
+  }
+
+  .masthead__avatar {
+    display: block;
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    margin-right: 0.45em;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .masthead__profile {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
   }
 
   #lang-toggle {
-    margin-left: 0.5em !important;
+    margin-left: 0.3em !important;
   }
 
-  // 더 좁은 폰에서는 이름 글자를 조금 줄이고, 그래도 안 들어가면(365px 미만) 합쳐졌을 때 아바타만 남긴다
+  .masthead__nav-toggle {
+    display: block;
+    position: relative;
+    flex-shrink: 0;
+    margin-left: 0.5em;
+  }
+
+  // 더 좁은 폰에서는 이름 글자를 조금 줄이고, 그래도 안 들어가면(340px 미만) 아바타만 홈 링크로 남긴다
   @media (max-width: 379px) {
     .masthead__title-text {
       font-size: 0.85em;
     }
   }
 
-  @media (max-width: 364px) {
+  // greedy-navigation.js는 사이드바의 ··· 버튼이 안 보이면 사이드바에 헤더 높이만큼
+  // padding-top을 인라인으로 준다(데스크톱 고정 사이드바용). 모바일에서 프로필 줄을
+  // 숨기면 그 분기를 타서 빈 공간이 생기므로 되돌린다. 사이드바가 fixed가 되는 폭은
+  // $sidebar-screen-min-width(1024px)라 이 범위와 겹치지 않는다.
+  .sidebar {
+    padding-top: 0 !important;
+  }
+
+  @media (max-width: 339px) {
     .masthead.is-profile-docked .masthead__title-text {
       display: none;
     }
   }
 
-  // 아바타가 들어갈 자리만큼 제목 오른쪽 여백(2em)을 줄인다
-  .masthead__menu-item--lg {
-    padding-right: 0.25em;
-  }
-
-  // 아바타는 폭 0에서 시작해 펼쳐지며, 이름이 옆으로 밀려난다
+  // 스크롤하면 합치기: 아바타는 폭 0에서 시작해 펼쳐지며 이름을 옆으로 민다
   .masthead__avatar {
-    display: block;
-    flex-shrink: 0;
     width: 0;
-    height: 26px;
     margin-right: 0;
-    border-radius: 50%;
-    object-fit: cover;
     opacity: 0;
     transform: scale(0.6);
     transition: width 0.25s ease, margin-right 0.25s ease, opacity 0.2s ease, transform 0.25s ease;
   }
 
-  // 아이콘 묶음은 자리를 미리 잡아 두고 보이기만 바꾼다 (헤더 레이아웃이 흔들리지 않게)
+  // GitHub·CV 아이콘은 자리를 미리 잡아 두고 보이기만 바꾼다 (헤더 레이아웃이 흔들리지 않게).
+  // 다크 모드·언어·햄버거 버튼은 늘 보인다.
   .masthead__profile {
-    display: flex;
-    align-items: center;
-    flex-shrink: 0;
-    margin-left: 0;
     visibility: hidden;
     opacity: 0;
     transform: translateY(-6px);
@@ -120,78 +164,107 @@ $masthead-profile-max: $large - 1px;
   transition: opacity 0.2s;
 
   &:hover,
-  &:focus-visible,
-  &[aria-expanded="true"] {
+  &:focus-visible {
     opacity: 1;
   }
 }
 
-.masthead__profile-more {
-  position: relative;
+// 다크 모드 버튼은 모바일에서만 (.masthead__profile-link의 display보다 뒤에 둔다)
+.masthead__theme-btn {
+  display: none;
+
+  @media screen and (max-width: $masthead-profile-max) {
+    display: inline-flex;
+    flex-shrink: 0;
+    margin-left: 0.4em;
+  }
 }
 
-.masthead__profile-urls {
+// 테마의 햄버거 버튼(.greedy-nav button)과 같은 모양
+.masthead__nav-btn {
+  display: flex;
+  align-items: center;
+  height: 2.25rem;
+  padding: 0 0.5rem;
+  border: 0;
+  border-radius: $border-radius;
+  background-color: var(--global-base-color);
+  color: #fff;
+  cursor: pointer;
+}
+
+.masthead__nav-panel {
   display: none;
   position: absolute;
   top: calc(100% + 12px);
-  right: -4px;
-  min-width: 12em;
-  margin: 0;
-  padding: 10px 12px;
-  list-style-type: none;
+  right: 0;
+  width: max-content;
+  min-width: 13em;
+  max-width: calc(100vw - 2em);
+  max-height: calc(100vh - 5em);
+  overflow-y: auto;
+  padding: 6px 0;
   border: 1px solid var(--global-border-color);
   border-radius: $border-radius;
   background: var(--global-bg-color);
   box-shadow: 0 0 10px rgba(#000, 0.25);
   font-family: $sans-serif;
-  font-size: 0.8em;
-  line-height: 1.5;
   z-index: 30;
 
   &.is-open {
     display: block;
   }
 
-  // 말풍선 꼬리 (사이드바 ··· 메뉴와 같은 모양)
-  &:before,
-  &:after {
-    display: block;
-    content: "";
-    position: absolute;
-    right: 8px;
-    width: 0;
-    border-style: solid;
-    border-width: 0 10px 10px;
-  }
-
-  &:before {
-    top: -11px;
-    border-color: var(--global-border-color) transparent;
-    z-index: 0;
-  }
-
-  &:after {
-    top: -10px;
-    border-color: var(--global-bg-color) transparent;
-    z-index: 1;
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
   }
 
   li {
+    margin: 0;
     white-space: nowrap;
-    margin-bottom: 5px;
-    padding-top: 2px;
-    padding-bottom: 2px;
+  }
+}
 
-    &:last-child {
-      margin-bottom: 0;
-    }
+// 섹션 제목: 작고 흐린 대문자로 두 묶음을 나눈다
+.masthead__nav-heading {
+  margin: 0;
+  padding: 8px 16px 4px;
+  color: var(--global-text-color-light);
+  font-size: 0.7em;
+  font-weight: bold;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+
+  & ~ & {
+    margin-top: 6px;
+    padding-top: 12px;
+    border-top: 1px solid var(--global-border-color);
+  }
+}
+
+.masthead__nav-pages a {
+  display: block;
+  padding: 8px 16px;
+  color: var(--global-masthead-link-color);
+  font-size: $type-size-5;
+
+  &:hover {
+    background: var(--global-border-color);
+  }
+}
+
+.masthead__nav-links {
+  font-size: 0.85em;
+
+  li {
+    padding: 5px 16px;
+    color: var(--global-text-color);
   }
 
   a {
-    display: inline-block;
-    padding-right: 5px;
     color: inherit;
-    text-decoration: none;
 
     &:hover {
       text-decoration: underline;
