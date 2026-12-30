@@ -1,0 +1,6 @@
+{% comment %} Buy Me a Coffee 후원 버튼. 사이드바, 모바일 햄버거 메뉴, 푸터가 함께 쓴다. 주소는 _config.yml의 author.buymeacoffee 한 곳에서 바꾸고, 비어 있으면 아무것도 그리지 않는다. 호출할 때 class로 자리별 스타일을 넘긴다. {% endcomment %}
+{% if site.author.buymeacoffee and site.author.buymeacoffee != "" %}
+<div class="support {{ include.class }}">
+  <a href="{{ site.author.buymeacoffee }}" class="support__button" target="_blank" rel="noopener" title="Buy Me a Coffee"><i class="fas fa-mug-hot" aria-hidden="true"></i><span data-lang-en="Buy me a coffee" data-lang-ko="커피 한 잔 후원하기" data-lang-ja="コーヒー1杯で応援">Buy me a coffee</span></a>
+</div>
+{% endif %}

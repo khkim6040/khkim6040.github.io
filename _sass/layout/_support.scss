@@ -1,0 +1,61 @@
+/* ==========================================================================
+   SUPPORT BUTTON (Buy Me a Coffee)
+   ========================================================================== */
+
+// 노란 바탕은 라이트·다크 테마에서 같은 색을 쓴다. 푸터와 사이드바의 링크 색 규칙보다
+// 우선하도록 .support를 함께 붙인다.
+$support-bg                 : #ffdd00;
+$support-text               : #0d0c22;
+
+.support .support__button {
+  display: inline-block;
+  padding: 0.5em 0.8em;
+  border: 1px solid transparent;
+  border-radius: $border-radius;
+  background: $support-bg;
+  color: $support-text;
+  font-family: $sans-serif;
+  font-size: $type-size-6;
+  font-weight: bold;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+
+  i {
+    margin-right: 0.5em;
+    color: inherit;
+  }
+
+  &:hover,
+  &:focus-visible {
+    background: mix(#000, $support-bg, 8%);
+    text-decoration: none;
+  }
+}
+
+.support--sidebar {
+  margin-top: 12px;
+}
+
+// 모바일 메뉴: 링크 목록과 좌우 여백을 맞춘다
+.support--menu {
+  padding: 8px 16px 10px;
+}
+
+// 푸터: 본문에서 눈을 뺏지 않도록 바탕 없이 테두리만 둔다
+.support--footer {
+  padding: 6px 0 8px;
+
+  .support__button {
+    border-color: var(--global-dark-border-color);
+    background: transparent;
+    color: inherit;
+
+    &:hover,
+    &:focus-visible {
+      border-color: $support-bg;
+      background: $support-bg;
+      color: $support-text;
+    }
+  }
+}
