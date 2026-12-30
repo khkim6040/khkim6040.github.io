@@ -32,6 +32,7 @@ author:
   soundcloud       : "ho0ou"
   blog             : "https://blog.naver.com/ho0ou"
   solvedac         : "https://solved.ac/profile/khkim6040"
+  buymeacoffee     : "https://buymeacoffee.com/khkim6040" # Buy Me a Coffee 페이지 전체 주소(https://...). 비어 있으면 푸터의 후원 링크가 보이지 않는다
 
 # Site Settings
 breadcrumbs              : false # true, false (default)
