@@ -37,6 +37,21 @@ header:
 - [Job Description Driven Development](https://jddd.gwanho.com) - Treating backend job postings as specs and rebuilding their systems as runnable local demos
 - [KR Breach Archive](https://kr-breach-archive.gwanho.com) - Archive of security breaches and data leaks at Korean companies
 
+## Writing
+
+- [2026 in Review: The Fastest Year of My Life + Rambling About AI]({% post_url 2026-12-31-2026-retrospective-en %})
+- [2025 in Review: Finally Graduating After Seven Years of College]({% post_url 2026-01-01-2025-retrospective-en %})
+- [503 에러부터 시작하는 Istio]({{ site.baseurl }}/contents/files/503-에러부터-시작하는-Istio-v1.0.0.epub)
+- [GC 로그부터 읽자]({{ site.baseurl }}/contents/files/GC-로그부터-읽자-v1.0.0.epub)
+
+## Hobbies
+
+- [Cycling]({{ site.baseurl }}/hobbies/bikes/)
+- [Books]({{ site.baseurl }}/hobbies/books/)
+- [Languages]({{ site.baseurl }}/hobbies/languages/)
+- [Music]({{ site.baseurl }}/hobbies/music/)
+- [Workouts]({{ site.baseurl }}/hobbies/workouts/)
+
 </div>
 
 <div data-content-lang="ko" markdown="1">
@@ -62,6 +77,21 @@ header:
 - [Job Description Driven Development](https://jddd.gwanho.com) - 백엔드 채용공고를 스펙 삼아 그 시스템을 로컬에서 돌아가는 데모로 다시 만드는 프로젝트
 - [KR Breach Archive](https://kr-breach-archive.gwanho.com) - 한국 기업 보안 침해·개인정보 유출 사고 아카이브
 
+## 글
+
+- [가장 빨리 지나갔던 2026년 회고 + AI 주저리주저리]({% post_url 2026-12-31-2026-retrospective %})
+- [2025년 회고: 7년다닌 대학을 드디어 졸업하며]({% post_url 2026-01-01-2025-retrospective %})
+- [503 에러부터 시작하는 Istio]({{ site.baseurl }}/contents/files/503-에러부터-시작하는-Istio-v1.0.0.epub)
+- [GC 로그부터 읽자]({{ site.baseurl }}/contents/files/GC-로그부터-읽자-v1.0.0.epub)
+
+## 취미
+
+- [자전거]({{ site.baseurl }}/hobbies/bikes/)
+- [독서]({{ site.baseurl }}/hobbies/books/)
+- [언어]({{ site.baseurl }}/hobbies/languages/)
+- [음악]({{ site.baseurl }}/hobbies/music/)
+- [운동]({{ site.baseurl }}/hobbies/workouts/)
+
 </div>
 
 <div data-content-lang="ja" markdown="1">
@@ -86,5 +116,20 @@ header:
 - [Concurrency Ticketing Lab](https://github.com/khkim6040/concurrency-ticketing-lab) - チケット予約システムでレースコンディションを切り替え、一貫性とスループットのトレードオフを観察
 - [Job Description Driven Development](https://jddd.gwanho.com) - バックエンドの求人票を仕様として、そのシステムをローカルで動くデモとして再現するプロジェクト
 - [KR Breach Archive](https://kr-breach-archive.gwanho.com) - 韓国企業のセキュリティ侵害・個人情報流出事故アーカイブ
+
+## 文章
+
+- [人生でいちばん早く過ぎた2026年の振り返り + AIについてのひとりごと]({% post_url 2026-12-31-2026-retrospective-ja %})
+- [2025年の振り返り：7年通った大学をついに卒業して]({% post_url 2026-01-01-2025-retrospective-ja %})
+- [503 에러부터 시작하는 Istio]({{ site.baseurl }}/contents/files/503-에러부터-시작하는-Istio-v1.0.0.epub)
+- [GC 로그부터 읽자]({{ site.baseurl }}/contents/files/GC-로그부터-읽자-v1.0.0.epub)
+
+## 趣味
+
+- [自転車]({{ site.baseurl }}/hobbies/bikes/)
+- [読書]({{ site.baseurl }}/hobbies/books/)
+- [語学]({{ site.baseurl }}/hobbies/languages/)
+- [音楽]({{ site.baseurl }}/hobbies/music/)
+- [ワークアウト]({{ site.baseurl }}/hobbies/workouts/)
 
 </div>

@@ -17,6 +17,14 @@
   function setLang(lang) {
     if (SUPPORTED.indexOf(lang) === -1) return;
     localStorage.setItem(STORAGE_KEY, lang);
+
+    // 글은 언어마다 주소가 다르므로 해당 번역본으로 이동한다
+    var translation = document.querySelector('.translation-banner a[hreflang="' + lang + '"]');
+    if (translation) {
+      location.href = translation.href;
+      return;
+    }
+
     document.documentElement.setAttribute('data-lang', lang);
     document.documentElement.setAttribute('lang', lang);
     applyLang(lang);
@@ -99,8 +107,9 @@
     }
   }
 
-  // Initialize
-  var lang = getLang();
+  // Initialize. 글에서는 저장된 언어 대신 읽고 있는 글의 언어로 헤더를 맞춘다
+  var article = document.querySelector('article[lang]');
+  var lang = article ? article.lang : getLang();
   document.documentElement.setAttribute('data-lang', lang);
 
   if (document.readyState === 'loading') {

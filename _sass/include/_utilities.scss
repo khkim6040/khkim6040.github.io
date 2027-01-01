@@ -193,6 +193,17 @@ body:hover .visually-hidden button {
   margin-right: 0.5em;
 }
 
+// Font Awesome에 없는 네이버 로고(Simple Icons, CC0)를 같은 자리에 쓸 수 있게 그린다
+.fa-naver::before {
+  content: "";
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  vertical-align: -0.06em;
+  background: currentColor;
+  clip-path: polygon(67.8% 53.5%, 30.7% 0, 0 0, 0 100%, 32.2% 100%, 32.2% 46.5%, 69.3% 100%, 100% 100%, 100% 0, 67.8% 0);
+}
+
 /* social icons*/
 
 .social-icons {
@@ -280,6 +291,10 @@ body:hover .visually-hidden button {
 
   .fa-soundcloud {
     color: $soundcloud-color;
+  }
+
+  .fa-naver {
+    color: #03c75a;
   }
 
   .fa-stack-exchange,
