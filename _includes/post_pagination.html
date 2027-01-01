@@ -1,10 +1,29 @@
 {% include base_path %}
 
 {% comment %} 이전/다음 버튼에 이동할 페이지 제목을 함께 보여 준다(버튼만 있으면 빈 상자처럼 보여서). 제목은 language.js가 언어에 맞게 바꾼다. {% endcomment %}
-{% if page.previous or page.next %}
+{% assign prev = page.previous %}
+{% assign next = page.next %}
+{% comment %} 글은 번역본끼리 섞이지 않도록 같은 언어의 이전/다음 글을 찾는다(site.posts는 최신순) {% endcomment %}
+{% if page.collection == "posts" %}
+  {% assign prev = nil %}
+  {% assign next = nil %}
+  {% assign found = false %}
+  {% for post in site.posts %}
+    {% if post.url == page.url %}
+      {% assign found = true %}
+    {% elsif post.lang == page.lang %}
+      {% if found %}
+        {% assign prev = post %}
+        {% break %}
+      {% endif %}
+      {% assign next = post %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+{% if prev or next %}
   <nav class="pagination pagination--titled">
-    {% if page.previous %}
-      {% assign p = page.previous %}
+    {% if prev %}
+      {% assign p = prev %}
       <a href="{{ base_path }}{{ p.url }}" class="pagination--pager pagination--pager-prev">
         <span class="pagination__label" data-lang-en="Previous" data-lang-ko="이전" data-lang-ja="前へ">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</span>
         <span class="pagination__title" data-lang-en="{{ p.title | strip_html | strip | escape }}" data-lang-ko="{{ p.title_ko | default: p.title | strip_html | strip | escape }}" data-lang-ja="{{ p.title_ja | default: p.title | strip_html | strip | escape }}">{{ p.title | strip_html | strip }}</span>
@@ -12,8 +31,8 @@
     {% else %}
       <span class="pagination--pager pagination--pager-prev disabled" aria-hidden="true"></span>
     {% endif %}
-    {% if page.next %}
-      {% assign n = page.next %}
+    {% if next %}
+      {% assign n = next %}
       <a href="{{ base_path }}{{ n.url }}" class="pagination--pager pagination--pager-next">
         <span class="pagination__label" data-lang-en="Next" data-lang-ko="다음" data-lang-ja="次へ">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</span>
         <span class="pagination__title" data-lang-en="{{ n.title | strip_html | strip | escape }}" data-lang-ko="{{ n.title_ko | default: n.title | strip_html | strip | escape }}" data-lang-ja="{{ n.title_ja | default: n.title | strip_html | strip | escape }}">{{ n.title | strip_html | strip }}</span>

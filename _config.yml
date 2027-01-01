@@ -130,7 +130,6 @@ defaults:
       author_profile: true
       read_time: true
       share: false
-      related: true
       lang: en
   # _pages
   - scope:

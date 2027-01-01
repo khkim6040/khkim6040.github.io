@@ -4,6 +4,13 @@
   {% assign words = page.content | strip_html | number_of_words %}
 {% endif %}
 
+{% comment %} 일본어는 띄어쓰기가 없어 글자 수로 센다(3자 = 1단어, 분당 약 480자) {% endcomment %}
+{% if post.read_time and post.lang == "ja" %}
+  {% assign words = post.content | strip_html | strip_newlines | size | divided_by: 3 %}
+{% elsif page.read_time and page.lang == "ja" and post.read_time != true %}
+  {% assign words = page.content | strip_html | strip_newlines | size | divided_by: 3 %}
+{% endif %}
+
 {% if site.words_per_minute %}
   {% if words < 180 %}
 	  {{ site.data.ui-text[site.locale].less_than | default: "less than" }} 1 {{ site.data.ui-text[site.locale].minute_read | default: "minute read" }}

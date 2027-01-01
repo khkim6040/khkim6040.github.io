@@ -243,6 +243,90 @@ figure {
       width: 100%;
     }
   }
+
+  // 한 줄에 한 장씩 크게 보는 사진 (기본 크기의 1.5배)
+  &.single > img {
+    max-width: 675px;
+  }
+
+  &.half.single > img {
+    @include breakpoint($small) {
+      width: calc(75% - 0.75em);
+    }
+  }
+
+  // 좌우로 넘겨 보는 사진 묶음
+  &.slide {
+    flex-wrap: nowrap;
+    -webkit-box-pack: start;
+            justify-content: flex-start;
+    gap: 0.5em;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+
+    > img {
+      flex: none;
+      width: auto;
+      max-width: none;
+      height: 24em;
+      scroll-snap-align: start;
+    }
+  }
+}
+
+/* 사진 크게 보기 (assets/js/photos.js) */
+
+figure > img[role="button"] {
+  cursor: zoom-in;
+}
+
+.photo-view {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  overflow: auto;
+  background: rgba(0, 0, 0, 0.9);
+  cursor: zoom-out;
+
+  &[open] {
+    display: flex;
+  }
+
+  img {
+    flex: none;
+    margin: auto;
+    max-width: 96%;
+    max-height: 96%;
+    object-fit: contain;
+    cursor: zoom-in;
+  }
+
+  &.is-full img {
+    max-width: none;
+    max-height: none;
+    cursor: zoom-out;
+  }
+
+  button {
+    position: fixed;
+    top: 0.25em;
+    right: 0.5em;
+    padding: 0 0.3em;
+    border: 0;
+    background: none;
+    color: #fff;
+    font-size: 2.5em;
+    line-height: 1.2;
+    text-shadow: 0 0 4px #000;
+    cursor: pointer;
+  }
+}
+
+html:has(.photo-view[open]) {
+  overflow: hidden;
 }
 
 /* Figure captions */
@@ -359,7 +443,6 @@ b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a,
    @media print {
     .masthead,
     .toc,
-    .page__related,
     .ads,
     .page__footer {
       display: none;

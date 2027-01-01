@@ -62,6 +62,7 @@ layout: compress
     {% include scripts.html %}
     <script src="{{ base_path }}/assets/js/language.js"></script>
     <script src="{{ base_path }}/assets/js/masthead-profile.js"></script>
+    {% if page.collection == 'posts' %}<script src="{{ base_path }}/assets/js/photos.js"></script>{% endif %}
 
   </body>
 </html>
