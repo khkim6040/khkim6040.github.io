@@ -52,4 +52,18 @@
       open(img);
     });
   });
+
+  // 사진 묶음 위에서 아래로 스크롤하면 오른쪽, 위로 스크롤하면 왼쪽으로 이동
+  document.querySelectorAll('figure.slide').forEach(function (strip) {
+    strip.addEventListener('wheel', function (e) {
+      // 확대(ctrl), 가로 스크롤, 이미 시작된 페이지 스크롤은 브라우저에 맡긴다
+      if (!e.cancelable || e.ctrlKey || Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+      var end = strip.scrollWidth - strip.clientWidth;
+      // 끝에 닿으면 페이지 스크롤로 이어진다
+      if (e.deltaY > 0 ? strip.scrollLeft >= end - 1 : strip.scrollLeft <= 0) return;
+      e.preventDefault();
+      strip.style.scrollSnapType = 'none'; // 스냅이 작은 이동량을 되돌리지 않게 한다
+      strip.scrollLeft += e.deltaY;
+    }, { passive: false });
+  });
 })();
