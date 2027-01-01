@@ -243,6 +243,24 @@ figure {
       width: 100%;
     }
   }
+
+  // 좌우로 넘겨 보는 사진 묶음
+  &.slide {
+    flex-wrap: nowrap;
+    -webkit-box-pack: start;
+            justify-content: flex-start;
+    gap: 0.5em;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+
+    > img {
+      flex: none;
+      width: auto;
+      max-width: none;
+      height: 24em;
+      scroll-snap-align: start;
+    }
+  }
 }
 
 /* Figure captions */
