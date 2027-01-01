@@ -244,6 +244,17 @@ figure {
     }
   }
 
+  // 한 줄에 한 장씩 크게 보는 사진 (기본 크기의 1.5배)
+  &.single > img {
+    max-width: 675px;
+  }
+
+  &.half.single > img {
+    @include breakpoint($small) {
+      width: calc(75% - 0.75em);
+    }
+  }
+
   // 좌우로 넘겨 보는 사진 묶음
   &.slide {
     flex-wrap: nowrap;
