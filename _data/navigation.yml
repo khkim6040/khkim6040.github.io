@@ -7,15 +7,5 @@
 # NOTE that only one of the CV options should be selected, the first is for the
 #      Markdown formatted page while the second is generated using JSON.
 
-main:
-  - title: "Books"
-    title_en: "Books"
-    title_ko: "책"
-    title_ja: "著書"
-    url: /books/
-  - title: "Hobbies"
-    title_en: "Hobbies"
-    title_ko: "취미"
-    title_ja: "趣味"
-    url: /hobbies/
-
+# 글·책·취미는 메인 화면(_pages/about.md)에서 바로 연결한다
+main: []
