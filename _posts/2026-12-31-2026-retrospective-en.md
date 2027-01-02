@@ -215,7 +215,7 @@ First, I think the amount a junior has to understand and deliver has grown. If a
 <figure class="single">
   <img src="{{ site.baseurl }}/contents/images/2026-retrospective/45.webp" alt="Karrot 2026 backend intern posting 1" width="1329" height="1400" loading="lazy">
   <img src="{{ site.baseurl }}/contents/images/2026-retrospective/46.webp" alt="Karrot 2026 backend intern posting 2" width="1392" height="658" loading="lazy">
-  <figcaption>Karrot, 2026 posting</figcaption>
+  <figcaption>Karrot, 2026 posting<br>They used to look for people who had done toy projects. Now they want people who have built and run a service with real users</figcaption>
 </figure>
 
 Or just look at Wrtn's developer intern posting that caused a stir not long ago, lol
@@ -231,6 +231,11 @@ What really bothers me is that the **opportunity** to build code-reading skills 
 Half joking and half serious, I go around saying, 'If only I'd been born 20 years earlier, I would have had so much fun as a developer.' I like debating things like whether to indent with spaces or tabs, whether to use vim, which language, framework, or library to choose, and how best to refactor. Now it all seems pointless. You just ask in the terminal, and it makes you the library, the feature, or the whole service.
 
 If there's a part I still find fun, it's designing systems at a higher level and building all sorts of things. In a way it feels like I got pushed up here by force because AI does all the low-level coding, but being a kind of development planner isn't so bad. Still, as my scope widens, I can't shake the feeling that what I'm building is a castle on sand. I think people used to take on this kind of role only after some years on the job, once they could write code reasonably well, had built up knowledge of the team's main frameworks and libraries, and had gotten familiar with their domain. But here I am, a first-year with no framework or library knowledge, migrating legacy repos and even building our own tools to verify the work. Problems are bound to come up, right? I design things so they can be rolled back when that happens, and I work hoping it never does.
+
+<figure>
+  <iframe src="https://www.youtube.com/embed/atejdWTUuuE" title="AI가 싹 바꿔버린 개발자의 업무들.. 5년차 개발자의 2026년 회고" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allowfullscreen></iframe>
+  <figcaption>A video I relate to (in Korean)</figcaption>
+</figure>
 
 If there's one thing I've felt as the world advances like this, it's that thinking for yourself is going to matter more. This year I used AI deeply, at work of course, but also in some fairly private areas. I thought AI was letting me make better decisions in most cases, and that it was making me more productive. But then I started to question whether these were really decisions I had thought through and made. Did I just hand them to AI because I didn't want to think? Then how far can I delegate? How can I be sure that a decision I made on my own would have turned out badly? Once you start delegating small things, you get hooked on the convenience and want to hand over the big decisions too. If I outsource not just knowledge but all of my thinking, what value does the individual have at that point?
 
