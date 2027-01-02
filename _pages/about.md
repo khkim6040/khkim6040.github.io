@@ -26,6 +26,7 @@ header:
 - [Vanish Pointer](https://github.com/khkim6040/vanish-pointer?tab=readme-ov-file#install) - macOS app that hides the cursor while you scroll, in any app
 - [AeroSpace Agent Notify](https://github.com/khkim6040/aerospace-agent-notify) - macOS notification when an AI agent finishes in an unfocused AeroSpace workspace
 - [Lingo Lens](https://chromewebstore.google.com/detail/lingo-lens/mnehecopfkjmgigoifmmjdkffhaahndf) - Chrome extension that translates pages into the language you're learning and shows word meanings on hover
+- [Guitar Splitter](https://gwanho.com/guitar-splitter) - Service that extracts backing tracks for guitar practice
 
 ## FOr FuN
 
@@ -66,6 +67,7 @@ header:
 - [Vanish Pointer](https://github.com/khkim6040/vanish-pointer?tab=readme-ov-file#install) - 어떤 앱에서든 스크롤 중에는 커서를 숨겨주는 macOS 앱
 - [AeroSpace Agent Notify](https://github.com/khkim6040/aerospace-agent-notify) - 포커스 밖 AeroSpace 워크스페이스에서 AI 에이전트 작업이 끝나면 macOS 알림을 보내주는 도구
 - [Lingo Lens](https://chromewebstore.google.com/detail/lingo-lens/mnehecopfkjmgigoifmmjdkffhaahndf) - 공부하는 언어로 웹페이지를 번역하고, 단어에 마우스를 올리면 뜻을 보여주는 크롬 익스텐션
+- [Guitar Splitter](https://gwanho.com/guitar-splitter) - 기타 연습용 반주 추출 서비스
 
 ## 재미로 만든 것
 
@@ -106,6 +108,7 @@ header:
 - [Vanish Pointer](https://github.com/khkim6040/vanish-pointer?tab=readme-ov-file#install) - どのアプリでもスクロール中はカーソルを隠すmacOSアプリ
 - [AeroSpace Agent Notify](https://github.com/khkim6040/aerospace-agent-notify) - フォーカス外のAeroSpaceワークスペースでAIエージェントの作業が終わるとmacOS通知を送るツール
 - [Lingo Lens](https://chromewebstore.google.com/detail/lingo-lens/mnehecopfkjmgigoifmmjdkffhaahndf) - 学習中の言語でWebページを翻訳し、単語にマウスを乗せると意味を表示するChrome拡張機能
+- [Guitar Splitter](https://gwanho.com/guitar-splitter) - ギター練習用の伴奏を抽出するサービス
 
 ## アソびデ作っタもノ
 
